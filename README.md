@@ -1,2 +1,2 @@
-# koreader_patch_and_plugins
+# All things about KOReader
 things I used and recommends
